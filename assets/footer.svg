@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="100%" role="img" aria-label="Built with curiosity, engineered with intent">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2"/><stop offset=".5" stop-color="#312E81"/><stop offset="1" stop-color="#090D18"/></linearGradient>
+  <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="1000" height="130" rx="16"/></clipPath>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>.mono{font-family:'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}</style>
+<g clip-path="url(#c)">
+  <rect width="1000" height="130" fill="url(#bg)"/>
+  <rect width="1000" height="130" fill="#090D18" fill-opacity=".35"/>
+  <rect x="150" y="38" width="700" height="1.5" fill="url(#ln)"/>
+  <circle r="3" cy="38.7" fill="#67E8F9" filter="url(#glow)"><animate attributeName="cx" values="150;850;150" dur="6s" repeatCount="indefinite"/></circle>
+  <text x="500" y="76" text-anchor="middle" class="mono" font-size="15" letter-spacing="5" fill="#E0F2FE">BUILT WITH CURIOSITY</text>
+  <text x="500" y="102" text-anchor="middle" class="mono" font-size="15" letter-spacing="5" fill="#67E8F9">ENGINEERED WITH INTENT</text>
+</g>
+</svg>

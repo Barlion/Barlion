@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" role="img" aria-label="Bravin Barlion — Software, Systems and Embedded Engineering">
+<title>Bravin Barlion — Software, Systems and Embedded Engineering</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090D18"/><stop offset=".55" stop-color="#101936"/><stop offset="1" stop-color="#1B1A4A"/></linearGradient>
+  <radialGradient id="g1" cx=".85" cy=".25" r=".6"><stop offset="0" stop-color="#0891B2" stop-opacity=".35"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx=".1" cy="1" r=".6"><stop offset="0" stop-color="#6366F1" stop-opacity=".25"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#BAE6FD"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2"/><stop offset=".5" stop-color="#6366F1"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#67E8F9" stroke-opacity=".05"/></pattern>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1000" height="300" rx="16"/></clipPath>
+</defs>
+<style>
+  .mono{font-family:'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace} .sans{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+  .tr{fill:none;stroke:#0891B2;stroke-opacity:.55;stroke-width:1.5;stroke-dasharray:5 9;animation:flow 2.4s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-28}}
+  .cyc{opacity:0;animation:cyc 9s infinite both}
+  .c2{animation-delay:3s} .c3{animation-delay:6s}
+  @keyframes cyc{0%{opacity:0;transform:translateY(6px)}5%{opacity:1;transform:translateY(0)}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
+  .pulse{animation:pulse 2.5s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.tr,.pulse{animation:none}.cyc{animation:none;opacity:0}.c1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1000" height="300" fill="url(#bg)"/>
+  <rect width="1000" height="300" fill="url(#grid)"/>
+  <rect width="1000" height="300" fill="url(#g1)"/>
+  <rect width="1000" height="300" fill="url(#g2)"/>
+  <rect y="294" width="1000" height="6" fill="url(#bar)"/>
+  <path d="M770 110 H735 L715 90 H690" class="tr"/><path d="M770 140 H745" class="tr"/><path d="M770 170 H745 L725 190 H700" class="tr"/><path d="M930 105 H955 L975 85 H1000" class="tr"/><path d="M930 135 H965 L985 155 H1000" class="tr"/><path d="M930 165 H945 L965 185 V300" class="tr"/>
+  <g stroke="#22D3EE" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"><line x1="770" y1="110" x2="790" y2="110"/><line x1="770" y1="140" x2="790" y2="140"/><line x1="770" y1="170" x2="790" y2="170"/><line x1="910" y1="105" x2="930" y2="105"/><line x1="910" y1="135" x2="930" y2="135"/><line x1="910" y1="165" x2="930" y2="165"/><line x1="815" y1="71" x2="815" y2="85"/><line x1="815" y1="205" x2="815" y2="219"/><line x1="850" y1="71" x2="850" y2="85"/><line x1="850" y1="205" x2="850" y2="219"/><line x1="885" y1="71" x2="885" y2="85"/><line x1="885" y1="205" x2="885" y2="219"/></g>
+  <rect x="790" y="85" width="120" height="120" rx="12" fill="#0B1226" stroke="#22D3EE" stroke-opacity=".8" stroke-width="2"/>
+  <rect x="802" y="97" width="96" height="96" rx="6" fill="none" stroke="#6366F1" stroke-opacity=".6"/>
+  <circle cx="812" cy="107" r="3" fill="#67E8F9" class="pulse"/>
+  <text x="850.0" y="158.0" text-anchor="middle" class="mono pulse" font-size="38" font-weight="800" fill="#67E8F9" filter="url(#glow)">BB</text>
+  <circle r="2.8" fill="#67E8F9" filter="url(#glow)"><animateMotion dur="3.0s" begin="0.0s" repeatCount="indefinite" path="M770 110 H735 L715 90 H690"/></circle><circle r="2.8" fill="#67E8F9" filter="url(#glow)"><animateMotion dur="3.6s" begin="0.4s" repeatCount="indefinite" path="M770 140 H745"/></circle><circle r="2.8" fill="#67E8F9" filter="url(#glow)"><animateMotion dur="4.2s" begin="0.8s" repeatCount="indefinite" path="M770 170 H745 L725 190 H700"/></circle><circle r="2.8" fill="#67E8F9" filter="url(#glow)"><animateMotion dur="4.8s" begin="1.2s" repeatCount="indefinite" path="M930 105 H955 L975 85 H1000"/></circle><circle r="2.8" fill="#67E8F9" filter="url(#glow)"><animateMotion dur="5.4s" begin="1.6s" repeatCount="indefinite" path="M930 135 H965 L985 155 H1000"/></circle><circle r="2.8" fill="#67E8F9" filter="url(#glow)"><animateMotion dur="6.0s" begin="2.0s" repeatCount="indefinite" path="M930 165 H945 L965 185 V300"/></circle>
+  <text x="56" y="84" class="mono" font-size="13" letter-spacing="3.5" fill="#22D3EE">// SOFTWARE · SYSTEMS · EMBEDDED</text>
+  <text x="54" y="152" class="sans" font-size="62" font-weight="800" letter-spacing="2" fill="url(#name)">BRAVIN BARLION</text>
+  <g class="sans" font-size="21" fill="#CBD5E1">
+    <text x="56" y="200" class="cyc c1"><tspan fill="#22D3EE" class="mono">› </tspan>Computer Scientist. Builder. Curious by design.</text>
+    <text x="56" y="200" class="cyc c2"><tspan fill="#22D3EE" class="mono">› </tspan>I take things apart to see how they work.</text>
+    <text x="56" y="200" class="cyc c3"><tspan fill="#22D3EE" class="mono">› </tspan>The machine, the software, and everything between.</text>
+  </g>
+  <text x="56" y="250" class="mono" font-size="13" fill="#94A3B8" letter-spacing=".5">NAIROBI, KENYA  ·  DeKUT  ·  CTO @ MUNA HEALTH</text>
+</g>
+</svg>
