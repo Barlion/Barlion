@@ -24,7 +24,7 @@
 
 > **I like taking things apart, figuring out how they work, and building something better.**
 
-I'm a Computer Science student at **Dedan Kimathi University of Technology**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
+I'm a **Computer Engineer**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
 
 ```text
 $ whoami
@@ -53,7 +53,7 @@ studying   ML approaches to cloud resource scheduling
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Barlion?tab=repositories&q=nightglass"><img src="./assets/card-nightglass.svg" alt="NIGHTGLASS — Linux hardware control and diagnostics. Active development." /></a>
+<a href="https://github.com/Barlion/NightGlass"><img src="./assets/card-nightglass.svg" alt="NIGHTGLASS — Linux hardware control and diagnostics. Active development." /></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://munahealth.org"><img src="./assets/card-muna.svg" alt="MUNA Health — maternal healthcare technology. Live pilot." /></a>
