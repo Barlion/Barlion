@@ -24,7 +24,7 @@
 
 > **I like taking things apart, figuring out how they work, and building something better.**
 
-I'm a **Computer Engineer**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
+I'm a Computer Science student at **Dedan Kimathi University of Technology**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
 
 ```text
 $ whoami
@@ -50,31 +50,21 @@ studying   ML approaches to cloud resource scheduling
 
 *A few things I've been building, breaking, fixing and improving.*
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Barlion/NightGlass"><img src="./assets/card-nightglass.svg" alt="NIGHTGLASS — Linux hardware control and diagnostics. Active development." /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://munahealth.org"><img src="./assets/card-muna.svg" alt="MUNA Health — maternal healthcare technology. Live pilot." /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Barlion?tab=repositories&q=arduino"><img src="./assets/card-arduino.svg" alt="Arduino Chaos — microcontroller and electronics experiments. Ongoing." /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Barlion?tab=repositories&q=cloud"><img src="./assets/card-cloud.svg" alt="Cloud Resource Optimisation — ML for cloud scheduling. Academic project." /></a>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<img src="./assets/card-nightglass.svg" width="400" alt="NIGHTGLASS: Linux hardware control and diagnostics for Razer hardware. Private repository, active development." />
+<a href="https://munahealth.org"><img src="./assets/card-muna.svg" width="400" alt="MUNA Health: maternal healthcare technology. Live pilot." /></a>
+<a href="https://github.com/Barlion/Arduino-chaos"><img src="./assets/card-arduino.svg" width="400" alt="Arduino Chaos: a 40-project embedded systems ecosystem. Open source." /></a>
+<img src="./assets/card-cloud.svg" width="400" alt="Cloud Resource Optimisation: ML for cloud scheduling. Academic project." />
+
+</div>
 
 <br/>
 
 ## Toolbox
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,kotlin,js,ts,react,nextjs,html,css,arduino,linux,bash,git,github,postgres,mysql,android,vscode&perline=10" alt="Python, C, C++, Java, Kotlin, JavaScript, TypeScript, React, Next.js, HTML, CSS, Arduino, Linux, Bash, Git, GitHub, PostgreSQL, MySQL, Android, VS Code" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,kotlin,js,ts,react,nextjs,html,css,arduino,linux,bash,git,github,postgres,mysql,androidstudio,vscode&perline=10" alt="Python, C, C++, Java, Kotlin, JavaScript, TypeScript, React, Next.js, HTML, CSS, Arduino, Linux, Bash, Git, GitHub, PostgreSQL, MySQL, Android Studio, VS Code" />
 </div>
 
 <br/>
