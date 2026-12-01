@@ -24,17 +24,17 @@
 
 > **I like taking things apart, figuring out how they work, and building something better.**
 
-I'm a Computer Science student at **Dedan Kimathi University of Technology**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
+I'm a **Computer Scientist**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
 
 ```text
 $ whoami
-bravin barlion — cs student · cto @ muna health · tinkerer
+bravin barlion — computer engineer · cto @ muna health · tinkerer
 
 $ cat now.txt
 building   NIGHTGLASS, Linux hardware control for Razer laptops
-shipping   MUNA Health, live pilot with a university-hospital partner
+shipping   MUNA Health, live pilot
 wiring     Arduino Chaos, microcontroller experiments
-studying   ML approaches to cloud resource scheduling
+studying   Embedded systems
 ```
 
 | | Where I work | What it looks like |
