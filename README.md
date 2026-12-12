@@ -7,6 +7,7 @@
 <a href="#selected-work"><b>Projects</b></a> &nbsp;·&nbsp;
 <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp;
 <a href="#beyond-the-terminal"><b>Beyond the terminal</b></a> &nbsp;·&nbsp;
+<a href="#play-me-at-chess"><b>Play me at chess</b></a> &nbsp;·&nbsp;
 <a href="#find-me"><b>Find me</b></a>
 
 <br/><br/>
@@ -88,6 +89,13 @@ I take things apart, experiment with unfamiliar technology, and learn by buildin
 
 <br/>
 
+## Play me at chess
+
+<!-- CHESS:START -->
+<!-- CHESS:END -->
+
+<br/>
+
 ## Find me
 
 <div align="center">
@@ -100,9 +108,5 @@ I'm always interested in meeting people who build interesting things.
 <a href="https://github.com/Barlion"><img src="https://img.shields.io/badge/GitHub-Barlion-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 &nbsp;
 <a href="https://munahealth.org"><img src="https://img.shields.io/badge/MUNA_Health-Explore_the_project-123B45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MUNA Health website" /></a>
-
-<br/><br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Built with curiosity. Engineered with intent." />
 
 </div>
