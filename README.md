@@ -22,9 +22,7 @@
 
 ## About
 
-> **I like taking things apart, figuring out how they work, and building something better.**
-
-I'm a **Computer Engineer**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
+> I'm a **Computer Engineer**, working at the intersection of software, hardware and intelligent systems. I don't just want code that works on my machine. I want to understand the machine, the software, and everything in between.
 
 ```text
 $ whoami
