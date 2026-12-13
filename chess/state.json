@@ -1,12 +1,23 @@
 {
- "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
- "moves": [],
- "last": null,
+ "fen": "rnbqkbnr/ppppppp1/8/7p/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+ "moves": [
+  {
+   "by": "Barlion",
+   "san": "e4"
+  },
+  {
+   "by": "bot",
+   "san": "h5"
+  }
+ ],
+ "last": "h7h5",
  "over_recorded": false,
  "record": {
   "visitors": 0,
   "bot": 0,
   "draws": 0
  },
- "players": {}
+ "players": {
+  "Barlion": 1
+ }
 }
